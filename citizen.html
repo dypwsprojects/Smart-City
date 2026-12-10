@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHERIA 2040 | Citizen Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">AETHERIA<span>.2040</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">1. Overview</a></li>
+      <li><a href="projects.html" class="nav-link">2. Future Projects</a></li>
+      <li><a href="energy.html" class="nav-link">3. Eco-Energy & AI</a></li>
+      <li><a href="mobility.html" class="nav-link">4. Smart Mobility</a></li>
+      <li><a href="blog.html" class="nav-link">5. Innovation Blog</a></li>
+      <li><a href="citizen.html" class="nav-link active">6. Citizen Portal</a></li>
+    </ul>
+    <button id="themeToggle" class="theme-btn">☀ Eco-Day Mode</button>
+  </nav>
+
+  <main>
+    <div class="badge">PARTICIPATORY GOVERNANCE</div>
+    <h1>Citizen <span class="gradient-text">Innovation Portal</span></h1>
+    <p class="lead">
+      Shape the 2045 urban expansion. Submit your smart-city concept below to publish it live to the public ledger.
+    </p>
+
+    <div class="grid-2">
+      <!-- Submit Proposal -->
+      <div class="card">
+        <h3>Submit a New Proposal</h3>
+        <form id="citizenForm">
+          <label for="citizenName">YOUR NAME / HANDLE</label>
+          <input type="text" id="citizenName" placeholder="e.g. Aarav K." required />
+
+          <label for="citizenCategory">CATEGORY</label>
+          <select id="citizenCategory">
+            <option value="Clean Energy">Clean Energy</option>
+            <option value="Smart Mobility">Smart Mobility</option>
+            <option value="Urban Greening">Urban Greening</option>
+            <option value="AI & Governance">AI & Governance</option>
+          </select>
+
+          <label for="citizenIdea">INNOVATION IDEA</label>
+          <textarea id="citizenIdea" rows="3" placeholder="Describe your idea for Aetheria 2045..." required></textarea>
+
+          <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Publish to Urban Ledger</button>
+        </form>
+      </div>
+
+      <!-- Live Community Feed -->
+      <div class="card">
+        <h3>Live Community Proposals</h3>
+        <p class="sub">Recent ideas logged by Aetheria residents:</p>
+        <div id="proposalFeed">
+          <div class="proposal-item">
+            <div class="card-label">URBAN GREENING • BY MAYA R.</div>
+            <p class="sub">Bioluminescent moss streetlights in pedestrian parks to save night-time grid power.</p>
+          </div>
+          <div class="proposal-item">
+            <div class="card-label">SMART MOBILITY • BY DEVESH P.</div>
+            <p class="sub">Synchronized drone-charging pads integrated into all public library rooftops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Direct Contact Urban Command -->
+    <div id="contact" style="margin-top: 3.5rem;">
+      <div class="badge">DIRECT COMMUNICATIONS</div>
+      <h2>Contact Urban Command</h2>
+      <p class="lead">Do not hesitate to contact us with inquiries, mission feedback, or municipal support requests.</p>
+
+      <div class="card" style="max-width: 700px; margin-top: 1.5rem;">
+        <form id="contactForm">
+          <label for="contactName">NAME</label>
+          <input type="text" id="contactName" placeholder="Enter your full name" required />
+
+          <label for="contactEmail">EMAIL ADDRESS</label>
+          <input type="email" id="contactEmail" placeholder="Enter your email address" required />
+
+          <label for="contactSubject">SUBJECT</label>
+          <input type="text" id="contactSubject" placeholder="What is this regarding?" required />
+
+          <label for="contactMessage">MESSAGE</label>
+          <textarea id="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+
+          <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Send Message</button>
+          <div id="contactStatus" class="result-box" style="display: none;"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <strong>FOLLOW OUR MISSIONS ON</strong>
+    <div class="social-links">
+      <a href="http://freewebsitetemplates.com" target="_blank" rel="noopener">Facebook</a>
+      <a href="http://freewebsitetemplates.com" target="_blank" rel="noopener">Twitter</a>
+      <a href="http://freewebsitetemplates.com" target="_blank" rel="noopener">Google+</a>
+      <a href="http://pinterest.com" target="_blank" rel="noopener">Pinterest</a>
+    </div>
+    <p>AETHERIA 2040 Urban Innovation Lab • Multi-Page HTML, CSS & JavaScript Project</p>
+    <p style="font-size: 0.85rem;">&copy; 2023 BY SPACE PROSPECTION | ALL RIGHTS RESERVED</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

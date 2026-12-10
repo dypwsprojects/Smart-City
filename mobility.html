@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHERIA 2040 | Smart Mobility</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">AETHERIA<span>.2040</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">1. Overview</a></li>
+      <li><a href="projects.html" class="nav-link">2. Future Projects</a></li>
+      <li><a href="energy.html" class="nav-link">3. Eco-Energy & AI</a></li>
+      <li><a href="mobility.html" class="nav-link active">4. Smart Mobility</a></li>
+      <li><a href="blog.html" class="nav-link">5. Innovation Blog</a></li>
+      <li><a href="citizen.html" class="nav-link">6. Citizen Portal</a></li>
+    </ul>
+    <button id="themeToggle" class="theme-btn">☀ Eco-Day Mode</button>
+  </nav>
+
+  <main>
+    <div class="badge">AUTONOMOUS TRANSIT NETWORK</div>
+    <h1>Zero-Congestion <span class="gradient-text">Smart Mobility</span></h1>
+    <p class="lead">
+      Private combustion cars are replaced by on-demand electric pods, high-speed MagLev tubes, and elevated solar cycleways.
+    </p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Interactive Commute Estimator</h3>
+        <p class="sub">Calculate your travel time and carbon saved using Aetheria’s transit network.</p>
+
+        <label for="distanceInput">ROUTE DISTANCE (KM)</label>
+        <input type="number" id="distanceInput" value="15" min="1" max="1500" />
+
+        <label for="modeSelect">TRANSIT MODE</label>
+        <select id="modeSelect">
+          <option value="hyperloop">Intercity Vacuum Hyperloop (1,150 km/h)</option>
+          <option value="maglev" selected>Subterranean MagLev (320 km/h)</option>
+          <option value="pod">Autonomous Electric Pod (90 km/h)</option>
+          <option value="skybike">Solar Sky-Cycleway (35 km/h)</option>
+        </select>
+
+        <button class="btn-primary" onclick="calculateCommute()" style="width: 100%; margin-top: 1rem;">Calculate Trip</button>
+
+        <div id="commuteResult" class="result-box">
+          <strong>Estimated Time:</strong> 2.8 mins • <strong>CO2 Saved:</strong> 3.2 kg
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>3-Tier Transit Architecture</h3>
+        <p class="sub">Separating pedestrians, passenger pods, and heavy freight eliminates accidents and traffic jams.</p>
+        <ul class="feature-list">
+          <li><strong>Tier 1 (Surface Greenways):</strong> Reclaimed roadways converted into parks, pedestrian plazas, and solar cycle tracks.</li>
+          <li><strong>Tier 2 (Sub-Surface Pods):</strong> AI-routed electric capsules traveling in platoons with zero traffic lights.</li>
+          <li><strong>Tier 3 (Deep Freight Tunnels):</strong> Dedicated robotic cargo tubes delivering retail goods directly into building basements overnight.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hyperloop Showcase -->
+    <article id="project-hyperloop" class="card" style="margin-top: 2.5rem;">
+      <div class="project-flex">
+        <div class="project-media">
+         
+        </div>
+
+        <div class="project-body">
+          <div class="card-label">INTERCITY VACUUM TRANSIT • PROJ 1</div>
+          <h2>Hyperloop Mode of Transport in 2040</h2>
+          <p class="sub">
+            By 2040, Hyperloop is projected to evolve from an experimental concept into a commercial, ultra-high-speed mass transit and freight network capable of moving passengers and cargo at speeds between <strong>1,100 and 1,220 km/h (700 to 760 mph)</strong>. The system operates by using magnetic levitation to float sleek pods inside sealed, low-pressure tubes where vacuum pumps remove nearly all air, virtually eliminating aerodynamic drag and rolling friction. Powered by linear electric motors and lined with solar panels for carbon-neutral energy, mature 2040 networks are envisioned to run automated pod convoys transporting up to 200 million passengers annually—turning routes like New Delhi to Mumbai into a 90-minute trip, London to Paris into 30 minutes, and Dubai to Abu Dhabi into just 12 minutes.
+          </p>
+<img src="E:\SC final\Images\Hyperloop City at Sunset.png" alt="Hyperloop Transit" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" />
+
+          <p class="sub">
+            Achieving widespread commercial deployment by 2040 requires overcoming significant financial, regulatory, and engineering obstacles. Development has shifted toward government-backed initiatives and academic research hubs, such as IIT Madras working alongside Indian Railways to build a commercial pilot corridor in India, and testing facilities like Swisspod in the United States, solving thermal expansion of long steel tubes, safe passenger G-force limits, and international safety certifications.
+          </p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <strong>FOLLOW OUR MISSIONS ON</strong>
+    <div class="social-links">
+      <a href="http://freewebsitetemplates.com" target="_blank" rel="noopener">Facebook</a>
+      <a href="http://freewebsitetemplates.com" target="_blank" rel="noopener">Twitter</a>
+      <a href="http://freewebsitetemplates.com" target="_blank" rel="noopener">Google+</a>
+      <a href="http://pinterest.com" target="_blank" rel="noopener">Pinterest</a>
+    </div>
+    <p>AETHERIA 2040 Urban Innovation Lab • Multi-Page HTML, CSS & JavaScript Project</p>
+    <p style="font-size: 0.85rem;">&copy; 2023 BY SPACE PROSPECTION | ALL RIGHTS RESERVED</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
