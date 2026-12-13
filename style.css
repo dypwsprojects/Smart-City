@@ -50,11 +50,19 @@ body.eco-day .navbar {
   background: rgba(240, 253, 244, 0.92);
 }
 
-/* PASTE THIS IN ITS PLACE: */
+/* Load the local Harry Potter font file */
+@font-face {
+  font-family: 'HarryPotter';
+  src: url("HARRYP__.TTF") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Navbar Logo across all 6 HTML pages */
 .logo {
-  font-family: 'Cinzel Decorative', serif;
-  font-size: 1.5rem;
-  font-weight: 900;
+  font-family: 'HarryPotter', serif;
+  font-size: 2.3rem;
+  font-weight: normal;
   text-decoration: none;
   letter-spacing: 3px;
   text-transform: uppercase;
@@ -65,10 +73,9 @@ body.eco-day .navbar {
 }
 
 .logo span {
-  font-weight: 700;
-  letter-spacing: 1px;
+  font-weight: normal;
+  letter-spacing: 2px;
 }
-
 
 .nav-links {
   list-style: none;
