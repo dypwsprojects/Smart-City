@@ -53,7 +53,7 @@ body.eco-day .navbar {
 /* Load the local Harry Potter font file */
 @font-face {
   font-family: 'HarryPotter';
-  src: url("HARRYP__.TTF") format("truetype");
+  src: url(HARRYP__.TTF) format("truetype");
   font-weight: normal;
   font-style: normal;
 }
