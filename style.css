@@ -143,12 +143,22 @@ h3 {
   margin-top: 0.25rem;
 }
 
+/* Your original color gradient (unchanged) */
 .gradient-text {
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
+/* Adds ONLY the Harry Potter font and size (no color changes) */
+h1 .gradient-text {
+  font-family: 'HarryPotter', serif;
+  font-size: clamp(3rem, 6.5vw, 5rem);
+  font-weight: normal;
+  letter-spacing: 4px;
+  display: inline-block;
+  margin-top: 0.35rem;
+}
 .lead {
   font-size: 1.12rem;
   color: var(--text-sub);
